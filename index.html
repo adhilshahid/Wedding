@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Shafeek &amp; Rahna · Nikkah · 20 December 2026</title>
+  <meta name="description" content="With the blessings of Allah, you are warmly invited to the Nikkah of Mohammed Shafeek M &amp; Rahna A — Sunday, 20 December 2026 at Arafa Auditorium, Vallakadavu, Thiruvananthapuram." />
+  <meta name="theme-color" content="#0b2e27" />
+
+  <!-- Link preview (WhatsApp / social). Update SITE_URL below after deploying if your Vercel URL differs. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shafeek &amp; Rahna · Nikkah Invitation" />
+  <meta property="og:description" content="Sunday, 20 December 2026 · 11:30 AM · Arafa Auditorium, Vallakadavu, Thiruvananthapuram. Insha Allah." />
+  <meta property="og:image" content="https://shafeek-weds-rahna.vercel.app/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://shafeek-weds-rahna.vercel.app/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+
+  <!-- ===== Opening gate ===== -->
+  <div class="gate" id="gate" role="button" tabindex="0" aria-label="Tap to open the invitation">
+    <div class="door door--left"><div class="door__arch"></div></div>
+    <div class="door door--right"><div class="door__arch"></div></div>
+    <div class="gate__center">
+      <p class="gate__bismillah" lang="ar">بِسْمِ ٱللَّٰهِ</p>
+      <div class="seal">
+        <span class="seal__ring"></span>
+        <span class="seal__mono">S<em>&amp;</em>R</span>
+      </div>
+      <p class="gate__hint">Tap to open</p>
+    </div>
+  </div>
+
+  <canvas id="sparkles" aria-hidden="true"></canvas>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="lanterns" aria-hidden="true">
+        <span class="lantern l1"></span><span class="lantern l2"></span><span class="lantern l3"></span>
+      </div>
+
+      <div class="arch-frame reveal">
+        <p class="bismillah" lang="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+        <p class="small-caps">In the name of Allah, the Most Gracious, the Most Merciful</p>
+
+        <div class="ornament" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+
+        <p class="intro">Together with their families, we joyfully invite you to celebrate the Nikkah of</p>
+
+        <h1 class="names">
+          <span class="name">Mohammed Shafeek</span>
+          <span class="amp">&amp;</span>
+          <span class="name">Rahna</span>
+        </h1>
+
+        <p class="date-line">
+          <span>Sunday</span><b>20 · 12 · 2026</b><span>11 Rajab 1448</span>
+        </p>
+        <p class="insha" >Insha Allah</p>
+      </div>
+
+      <a class="scroll-cue" href="#ayah" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ===== Ayah ===== -->
+    <section class="ayah" id="ayah">
+      <div class="reveal">
+        <p class="ayah__ar" lang="ar">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+        <p class="ayah__en">“…and He placed between you affection and mercy.”</p>
+        <p class="ayah__ref">— Surah Ar-Rum 30:21</p>
+      </div>
+    </section>
+
+    <!-- ===== Couple ===== -->
+    <section class="couple">
+      <h2 class="section-title reveal">The Couple</h2>
+      <div class="couple__grid">
+        <article class="person reveal">
+          <div class="person__arch"><span>S</span></div>
+          <h3>Mohammed Shafeek&nbsp;M</h3>
+          <p class="person__role">Son of</p>
+          <p class="person__parents">Mr. Maheen Kannu &amp; Mrs. Fathima Maheen</p>
+          <p class="person__addr">Nisa Manzil, Plot No. 21, Sreenagar,<br />Manacaud P.O, Thiruvananthapuram</p>
+          <p class="person__grand">Grandson of Late Mohammed Noohu &amp; Late Safiya&nbsp;Beevi<br />and Late Noorudeen &amp; Late Beema&nbsp;Beevi</p>
+        </article>
+
+        <div class="couple__join reveal" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M40 8a24 24 0 1 0 16 42A20 20 0 1 1 40 8z" /><path d="M46 20l2.4 5 5.6.8-4 4 1 5.6-5-2.6-5 2.6 1-5.6-4-4 5.6-.8z" /></svg>
+        </div>
+
+        <article class="person reveal">
+          <div class="person__arch"><span>R</span></div>
+          <h3>Rahna A</h3>
+          <p class="person__role">Daughter of</p>
+          <p class="person__parents">Mr. Raheem &amp; Mrs. Adheela</p>
+          <p class="person__addr">Afreen Manzil, Triveni Nagar,<br />Paruthikuzhy, Thiruvananthapuram</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Countdown ===== -->
+    <section class="countdown">
+      <h2 class="section-title light reveal">Counting the moments</h2>
+      <div class="timer reveal" id="timer">
+        <div class="tile"><b id="cd-days">00</b><span>Days</span></div>
+        <div class="tile"><b id="cd-hours">00</b><span>Hours</span></div>
+        <div class="tile"><b id="cd-mins">00</b><span>Minutes</span></div>
+        <div class="tile"><b id="cd-secs">00</b><span>Seconds</span></div>
+      </div>
+      <p class="timer__msg reveal" id="timer-msg">until we say <em>Qabiltu</em></p>
+    </section>
+
+    <!-- ===== Event ===== -->
+    <section class="event">
+      <h2 class="section-title reveal">The Nikkah</h2>
+      <div class="event__card reveal">
+        <div class="event__item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+          <h4>Date</h4>
+          <p>Sunday, 20 December 2026</p>
+          <small>11 Rajab 1448 AH</small>
+        </div>
+        <div class="event__item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M5 4l3-2M19 4l-3-2"/></svg>
+          <h4>Time</h4>
+          <p>11:30 AM – 12:00 Noon</p>
+          <small>Indian Standard Time</small>
+        </div>
+        <div class="event__item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <h4>Venue</h4>
+          <p>Arafa Auditorium</p>
+          <small>Vallakadavu, Thiruvananthapuram, Kerala</small>
+        </div>
+      </div>
+      <div class="btn-row reveal">
+        <a class="btn" id="gcal" target="_blank" rel="noopener">Add to Google Calendar</a>
+        <button class="btn btn--ghost" id="ics" type="button">Save to Calendar (.ics)</button>
+      </div>
+    </section>
+
+    <!-- ===== Map ===== -->
+    <section class="venue">
+      <h2 class="section-title reveal">Find your way</h2>
+      <div class="map reveal">
+        <iframe
+          title="Map to Arafa Auditorium, Vallakadavu"
+          src="https://maps.google.com/maps?q=Arafa%20Convention%20Centre%2C%20Vallakkadavu%2C%20Thiruvananthapuram&ll=8.479114,76.9323504&z=16&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <p class="venue__addr reveal">Arafa Auditorium · Vallakadavu · Thiruvananthapuram, Kerala</p>
+      <div class="btn-row reveal">
+        <a class="btn" href="https://maps.app.goo.gl/fnBMpexQDw3oXQe97" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </section>
+
+    <!-- ===== Dua & notes ===== -->
+    <section class="dua">
+      <div class="reveal">
+        <p class="dua__ar" lang="ar">بَارَكَ ٱللَّٰهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+        <p class="dua__en">“May Allah bless you both, shower His blessings upon you, and unite you in goodness.”</p>
+        <p class="dua__note">Your presence and duas are the most precious gift.</p>
+      </div>
+
+      <div class="ornament reveal" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+
+      <div class="little reveal">
+        <p class="small-caps">Sharing the happiness</p>
+        <p class="little__names"><span>Dua Hijaz</span> <span>Izaan Shabeer</span> <span>Liyaan Hijaz</span></p>
+      </div>
+
+      <div class="hosts reveal">
+        <p class="small-caps">With warm regards</p>
+        <p class="hosts__names">Mr. Maheen Kannu &amp; Mrs. Fathima Maheen</p>
+        <div class="btn-row">
+          <a class="btn btn--ghost btn--sm" href="tel:+919495666399">Call 94956 66399</a>
+          <a class="btn btn--ghost btn--sm" href="tel:+918891961190">Call 88919 61190</a>
+        </div>
+      </div>
+
+      <p class="notice reveal">No reception at the groom’s residence</p>
+    </section>
+
+    <footer class="footer">
+      <p class="footer__names">Shafeek <em>&amp;</em> Rahna</p>
+      <p class="footer__date">20 · 12 · 2026</p>
+      <button class="btn btn--light" id="share" type="button">Share this invitation</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
